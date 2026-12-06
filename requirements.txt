@@ -1,0 +1,29 @@
+# =============================================================================
+# Railway Buddy — runtime dependencies (only what the code imports)
+# =============================================================================
+
+# --- API & UI ---
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+streamlit>=1.50.0,<2.0
+pydantic>=2.7.1
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
+requests>=2.32.2
+plotly>=5.22.0
+
+# --- ML & statistics ---
+scikit-learn>=1.8.0,<1.10   # model pickles were written with 1.8/1.9
+xgboost>=3.0.0,<4.0
+lightgbm>=4.3.0,<5.0
+shap>=0.45.1,<1.0
+pandas>=2.2.2
+numpy>=1.26.4
+scipy>=1.13.0
+tqdm>=4.66.4
+
+# --- LLM (Gemini is called over plain HTTPS; Azure OpenAI is optional) ---
+langchain-openai>=0.1.8
+
+# --- Governance: resource utilisation ---
+psutil>=5.9.0

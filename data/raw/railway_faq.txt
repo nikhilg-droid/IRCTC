@@ -1,0 +1,1500 @@
+Q: How do I check my PNR status?
+A: You can check PNR status on the IRCTC website under 'PNR Status', by SMS to 139 with your PNR number, or by calling the helpline 14646.
+
+Q: What is Tatkal booking?
+A: Tatkal is a special quota for urgent bookings. AC class opens at 10:00 AM and SL class at 11:00 AM, one day before the journey. Additional Tatkal charges apply.
+
+Q: Can I cancel a Tatkal ticket?
+A: Tatkal tickets are generally non-refundable. However, if the train is cancelled or delayed by more than 3 hours, a full refund is provided.
+
+Q: What does WL mean on my ticket?
+A: WL stands for Waitlist. Your berth is not confirmed yet. If passengers ahead of you cancel, your WL number drops and you may get confirmed.
+
+Q: What is RAC status?
+A: RAC (Reservation Against Cancellation) means you have a guaranteed seat but may share a side berth with another passenger. You will get a full berth if a confirmed passenger cancels.
+
+Q: How long does a refund take?
+A: Refunds typically take 5-7 days for credit cards, 3-5 days for net banking, instant for IRCTC wallet, and 1-3 days for UPI.
+
+Q: What is the senior citizen discount?
+A: Male passengers 60+ and female passengers 58+ get 50% discount on SL, 3A, and 2A class tickets. 40% on 1A.
+
+Q: How much advance can I book a ticket?
+A: You can book up to 120 days in advance excluding the day of departure.
+
+Q: What is dynamic pricing on trains?
+A: Premium trains like Rajdhani, Shatabdi use flexi fare where prices increase by 10% for every 10% of seats sold. Maximum is 1.5x base fare.
+
+Q: How many passengers can I book per PNR?
+A: Maximum 6 passengers per PNR for normal quota. Maximum 2 passengers per PNR for Tatkal quota.
+
+Q: What is the cancellation fee for 3A class?
+A: For cancellations more than 48 hours before departure, the cancellation fee for 3A is ₹180. Between 12-48 hours, it is 25% of fare.
+
+Q: Can I get a refund for WL ticket?
+A: If your WL ticket is not confirmed at the time of charting, you automatically get a full refund. No action needed.
+
+Q: What documents do I need for travel?
+A: You need a valid government ID: Aadhaar Card, PAN Card, Voter ID, Driving License, or Passport.
+
+Q: How do I file a TDR?
+A: Go to IRCTC website, My Bookings section, and file a Ticket Deposit Receipt (TDR) within 72 hours of the journey for partial journey refunds.
+
+Q: What is the helpline number for IRCTC?
+A: IRCTC 24x7 helpline: 14646. Railway enquiry: 139.
+
+Q: What is GNWL?
+A: GNWL (General Quota Waitlist) is the most common waitlist type, covering all passengers booking from the train's origin station.
+
+Q: What is RLWL?
+A: RLWL (Remote Location Waitlist) is for passengers booking from intermediate stations not covered by the General Quota.
+
+Q: My train was cancelled. Will I get a refund?
+A: Yes, if your train is cancelled by Railways, you get a full refund automatically without any cancellation charges.
+
+Q: What is the Garib Rath Express?
+A: Garib Rath Express is an all-AC sleeper train offering affordable AC 3-Tier travel for budget-conscious passengers.
+
+Q: Can I book tickets without internet?
+A: Yes, you can book at any PRS (Passenger Reservation System) counter at railway stations. IRCTC agents also offer booking services.
+
+Q: What is the maximum fine for travelling without ticket?
+A: The penalty for travelling without a valid ticket is ₹250 plus the applicable fare for the journey undertaken.
+
+Q: How do I upgrade my class?
+A: Class upgrades are available at the station before departure, subject to availability. Contact the Station Manager or Ticket Examiner.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Tejas Express running on time today?
+A: For real-time running status of Tejas Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Tejas Express running on time today?
+A: For real-time running status of Tejas Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Chennai to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Hyderabad is ₹380. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Bangalore in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Bangalore is ₹730. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Delhi to Bangalore in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Bangalore is ₹730. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Kolkata to Guwahati?
+A: The journey from Kolkata to Guwahati typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Tejas Express running on time today?
+A: For real-time running status of Tejas Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Chennai to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Hyderabad is ₹380. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Kolkata to Guwahati?
+A: The journey from Kolkata to Guwahati typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Chennai to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Hyderabad is ₹380. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Kolkata to Guwahati?
+A: The journey from Kolkata to Guwahati typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Kolkata to Guwahati?
+A: The journey from Kolkata to Guwahati typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Delhi to Bangalore in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Bangalore is ₹730. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Kolkata to Guwahati?
+A: The journey from Kolkata to Guwahati typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Humsafar Express?
+A: Humsafar Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Kolkata to Guwahati?
+A: The journey from Kolkata to Guwahati typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Chennai to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Hyderabad is ₹380. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Chennai to Kolkata?
+A: The journey from Chennai to Kolkata typically takes 27 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What classes are available on Tejas Express?
+A: Tejas Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Vande Bharat?
+A: Vande Bharat typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Bangalore in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Bangalore is ₹730. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Mumbai to Ahmedabad in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Ahmedabad is ₹250. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Pune to Hyderabad?
+A: The journey from Pune to Hyderabad typically takes 10 hours by major express trains. Duration varies by train type.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Chennai to Hyderabad?
+A: The journey from Chennai to Hyderabad typically takes 12 hours by major express trains. Duration varies by train type.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Duronto running on time today?
+A: For real-time running status of Duronto, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Delhi to Jaipur in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Jaipur is ₹195. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Kolkata to Guwahati in Sleeper class?
+A: The approximate Sleeper class fare from Kolkata to Guwahati is ₹450. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: What is the fare from Pune to Hyderabad in Sleeper class?
+A: The approximate Sleeper class fare from Pune to Hyderabad is ₹320. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Mumbai to Delhi?
+A: The journey from Mumbai to Delhi typically takes 16 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Garib Rath?
+A: Garib Rath typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: Is Humsafar Express running on time today?
+A: For real-time running status of Humsafar Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Delhi to Bangalore in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Bangalore is ₹730. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Delhi to Bangalore in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Bangalore is ₹730. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: Is Mail Express running on time today?
+A: For real-time running status of Mail Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What classes are available on Shatabdi Express?
+A: Shatabdi Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Delhi to Bangalore?
+A: The journey from Delhi to Bangalore typically takes 35 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: How long is the journey from Delhi to Jaipur?
+A: The journey from Delhi to Jaipur typically takes 5 hours by major express trains. Duration varies by train type.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: How long is the journey from Delhi to Lucknow?
+A: The journey from Delhi to Lucknow typically takes 7 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Mail Express?
+A: Mail Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Mumbai to Goa in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Goa is ₹280. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Is Vande Bharat running on time today?
+A: For real-time running status of Vande Bharat, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: What is the fare from Mumbai to Delhi in Sleeper class?
+A: The approximate Sleeper class fare from Mumbai to Delhi is ₹485. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Rajdhani Express?
+A: Rajdhani Express typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: Is Garib Rath running on time today?
+A: For real-time running status of Garib Rath, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: What is the fare from Delhi to Lucknow in Sleeper class?
+A: The approximate Sleeper class fare from Delhi to Lucknow is ₹240. Final fare may vary based on dynamic pricing and quotas.
+
+Q: Can I book a lower berth?
+A: You can select berth preference at the time of booking, but it is subject to availability. Senior citizens and pregnant women are given priority for lower berths.
+
+Q: What is the fare from Chennai to Kolkata in Sleeper class?
+A: The approximate Sleeper class fare from Chennai to Kolkata is ₹620. Final fare may vary based on dynamic pricing and quotas.
+
+Q: How long is the journey from Mumbai to Goa?
+A: The journey from Mumbai to Goa typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: What classes are available on Duronto?
+A: Duronto typically offers SL (Sleeper), 3A (AC 3-Tier), 2A (AC 2-Tier), and in some trains 1A (AC First Class). Please check availability on IRCTC.
+
+Q: How long is the journey from Mumbai to Ahmedabad?
+A: The journey from Mumbai to Ahmedabad typically takes 8 hours by major express trains. Duration varies by train type.
+
+Q: Is Rajdhani Express running on time today?
+A: For real-time running status of Rajdhani Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
+Q: Is Shatabdi Express running on time today?
+A: For real-time running status of Shatabdi Express, please check NTES website or the IRCTC Rail Connect app's 'Where is my Train' feature.
+
