@@ -15,7 +15,17 @@ Streamlit UI and replaces none of it: both read from the same `/api/v1` endpoint
 
 ![Control tower, dark mode](../docs/screenshots/web-05-tower-dark.png)
 
-## Run it
+## Run the demo (one command)
+
+Needs **Python 3.10+** and **Node.js 20+**. From the repository root:
+
+- **Windows:** double-click `start_demo.bat` (or run `start_demo.bat fresh` for a clean Control Tower)
+- **macOS / Linux:** `./start_demo.sh` (or `./start_demo.sh fresh`)
+
+The first run installs everything (a few minutes, needs internet); later runs start in seconds and work
+offline. The browser opens at http://localhost:5173. Stop with Ctrl+C (Windows: close both windows).
+
+## Run it manually
 
 Start the API first, from the repository root:
 

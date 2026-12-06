@@ -111,3 +111,4 @@ _to_delete/
 
 # durable governance state (audit trail, lifecycle) — created at runtime
 runtime/
+api.log
