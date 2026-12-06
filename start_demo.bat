@@ -5,16 +5,36 @@ REM                                           start_demo.bat fresh    (clean Con
 setlocal
 cd /d "%~dp0"
 
-where python >nul 2>nul || (echo Python 3.10+ is required: https://www.python.org/downloads/ & pause & exit /b 1)
+REM The saved models need Python 3.10-3.13 (prefer 3.11). Use the Windows "py" launcher to find one,
+REM so a newer Python installed alongside (e.g. 3.14 or 3.15) is never picked by mistake.
+set "PY="
+py -3.11 --version >nul 2>nul && set "PY=py -3.11"
+if not defined PY (py -3.12 --version >nul 2>nul && set "PY=py -3.12")
+if not defined PY (py -3.13 --version >nul 2>nul && set "PY=py -3.13")
+if not defined PY (py -3.10 --version >nul 2>nul && set "PY=py -3.10")
+if not defined PY (
+  python -c "import sys; sys.exit(0 if (3,10) <= sys.version_info[:2] <= (3,13) else 1)" >nul 2>nul && set "PY=python"
+)
+if not defined PY (
+  echo.
+  echo This project needs Python 3.11 ^(3.10 to 3.13 also work^). Your Python is too new or missing.
+  echo Install Python 3.11 from https://www.python.org/downloads/release/python-3119/
+  echo ^(choose "Windows installer 64-bit"^). You can keep your other Python installed.
+  echo Then run start_demo.bat again.
+  echo.
+  pause & exit /b 1
+)
+echo ==^> Using Python:
+%PY% --version
 where npm >nul 2>nul || (echo Node.js 20+ is required: https://nodejs.org/ & pause & exit /b 1)
 
 if not exist .venv (
   echo ==^> Creating Python environment ^(first run only^)...
-  python -m venv .venv || (pause & exit /b 1)
+  %PY% -m venv .venv || (pause & exit /b 1)
 )
 if not exist .venv\.installed (
   echo ==^> Installing Python packages ^(first run only, a few minutes^)...
-  .venv\Scripts\python -m pip install -q -r requirements.txt || (pause & exit /b 1)
+  .venv\Scripts\python -m pip install -q --upgrade pip & .venv\Scripts\python -m pip install -r requirements.txt || (pause & exit /b 1)
   type nul > .venv\.installed
 )
 if not exist web\node_modules (
