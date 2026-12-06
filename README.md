@@ -324,6 +324,7 @@ python run_platform.py            # starts API + UI (data and models are already
 |---|---|
 | Railway Buddy (Streamlit) | http://localhost:8501 |
 | FastAPI backend · Swagger | http://localhost:8000 · http://localhost:8000/docs |
+| Interactive web app (React) | http://localhost:5173 — `cd web && npm install && npm run dev` (needs Node 20+; see [`web/README.md`](web/README.md)) |
 
 Or with Docker: `docker compose up --build`.
 
@@ -379,6 +380,7 @@ Interactive docs at `/docs`. `[op]` = operator key, `[admin]` = admin key.
 | **Supervisor & approvals** | `GET /supervisor/dashboard` · `/supervisor/actions` · `POST /supervisor/cycle [op]` · `/supervisor/chaos [op]` · `/supervisor/rollback [op]` · `GET /supervisor/hitl/pending` · `/hitl/history` · `POST /supervisor/hitl/decide [admin]` · `/supervisor/reset [admin]` |
 | **Lifecycle** | `GET /lifecycle/platform` · `/lifecycle/model/{id}` · `/lifecycle/retrain-history` · `POST /lifecycle/retrain [op]` · `/lifecycle/promote [op → approval]` · `/lifecycle/canary/stop [op]` |
 | **Monitors** | `GET /health/platform` · `/health/sla` · `/resources` · `/drift/all` · `/behaviour` · `/bias/audit/all` · `/hallucination/stats` · `/incidents/open` · `/incidents/history/all` · `POST /incidents/{id}/resolve [op]` |
+| **Web lookups** | `GET /meta/stations?q=` · `/meta/trains?q=` · `/meta/trains/{number}/route` · `/meta/stations/map` |
 | **Audit & compliance** | `GET /audit/log` · `/audit/verify` · `/compliance` · `POST /supervisor/report [op]` · `POST /traffic/simulate [op]` |
 
 (Governance paths are under `/api/v1/governance`; passenger paths under `/api/v1`.)

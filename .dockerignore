@@ -10,3 +10,5 @@ models/registry/lifecycle_state.json
 _to_delete/
 .env
 docs/screenshots/
+web/node_modules
+web/dist

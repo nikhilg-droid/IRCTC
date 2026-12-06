@@ -32,6 +32,7 @@ from backend.routers import (
     fare,
     fraud,
     governance,
+    meta,
     planner,
     recommend,
     support,
@@ -93,7 +94,7 @@ app = FastAPI(
 )
 
 # ── Middleware ─────────────────────────────────────────────────────────────────
-_origins = [o.strip() for o in os.getenv("RB_ALLOWED_ORIGINS", "http://localhost:8501,http://127.0.0.1:8501").split(",") if o.strip()]
+_origins = [o.strip() for o in os.getenv("RB_ALLOWED_ORIGINS", "http://localhost:8501,http://127.0.0.1:8501,http://localhost:5173,http://127.0.0.1:5173").split(",") if o.strip()]
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_origins,
@@ -128,6 +129,7 @@ app.include_router(fare.router, prefix=API_V1_PREFIX)
 app.include_router(support.router, prefix=API_V1_PREFIX)
 app.include_router(fraud.router, prefix=API_V1_PREFIX)
 app.include_router(governance.router, prefix=API_V1_PREFIX)
+app.include_router(meta.router, prefix=API_V1_PREFIX)
 
 
 # ── System Health Endpoints ────────────────────────────────────────────────────
